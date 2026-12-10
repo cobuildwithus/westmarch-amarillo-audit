@@ -1,0 +1,12 @@
+{
+  "slug": "amarillo-audit",
+  "nodeId": "amarillo-audit",
+  "title": "Amarillo spending audit",
+  "shortLabel": "Amarillo audit",
+  "question": "Where does Amarillo's public money go, and what specific spending anomalies stand out?",
+  "tags": [
+    "civic-audit"
+  ],
+  "repoUrl": "https://github.com/cobuildwithus/westmarch-amarillo-audit",
+  "benchmarkToolsSha": null
+}
